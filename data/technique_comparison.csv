@@ -1,0 +1,6 @@
+technique,start_cost,optimal_cost,iterations,seconds,matrix_cells,same_optimum_as_best,gap_pct_vs_best
+Transportation: North-West Corner + MODI,2791147953.0,1936060.0,934.0,1.6914257799999177,19364,True,0.0
+Transportation: Least Cost + MODI,105920843.0,1936060.0,420.0,0.7759083170003578,19364,True,0.0
+Transportation: Vogel (VAM) + MODI,107310233.0,1936060.0,445.0,1.7100882289996662,19364,True,0.0
+LPP solved by Simplex (HiGHS dual simplex),,1936060.0,,1.3141093809990707,19364,True,0.0
+"Assignment problem (Hungarian, 1 bike = 1 item)",,1936060.0,,27.201907157999813,21827584,True,0.0
