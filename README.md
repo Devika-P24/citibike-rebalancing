@@ -2,7 +2,7 @@
 
 Overnight redistribution of New York Citi Bikes using Operations Research.
 
-**Live app:** https://citibike-rebalancing-nnhpzadxfvepxgzdegzfjm.streamlit.app/
+**Live app:** https://citibike-rebalancing-fdpskumns5tjmc7gxeutvh.streamlit.app/
 
 Operations Research mini project, CHRIST (Deemed to be University).
 
