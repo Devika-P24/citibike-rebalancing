@@ -38,7 +38,7 @@ streamlit run app_final.py
 ## Files
 - `app_final.py`: the live app
 - `data/`: saved results the app reads
-- `CitiBike_OR_MiniProject.ipynb`: analysis notebook
+- `CitiBike_MiniProject.ipynb`: analysis notebook
 
 ## Data
 - Trip history: `202610-citibike-tripdata.zip` from the [Citi Bike data repository](https://s3.amazonaws.com/tripdata/index.html) (about 5 million records, not included here)
